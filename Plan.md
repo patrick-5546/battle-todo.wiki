@@ -1,7 +1,3 @@
-Welcome to the battle-todo wiki!
-
-# battle-todo
-
 * Form teams of 5, compete against other teams
 * Leaderboards and stats reset weekly (teams, individual players)
 * You get points for completing tasks on your to-do list
@@ -15,4 +11,4 @@ Welcome to the battle-todo wiki!
     * Receive bonus points
 * *Lockout timer*
 
-* italicized points are things to consider when implementing
+*Italicized points are things to consider implementing*
