@@ -6,7 +6,6 @@
 * However, penalty if you don’t complete things you put on your list
 * Spend points towards different skills (per player)
     * Skills TBD
-* Will show results summary at half time, for you to adjust your skills for the second half
 * MVP from winning team voted by opposite team, based on their strategy and to-do list
     * Receive bonus points
 
@@ -14,3 +13,4 @@
 * Lockout timer
 * One day offset, points gained from doing stuff yesterday are used in today’s match
     * Need time for when tasks are completed
+* Will show results summary at half time, for you to adjust your skills for the second half 
